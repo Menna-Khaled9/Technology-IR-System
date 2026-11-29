@@ -1,0 +1,58 @@
+﻿Term,Document ID,Positions (1-based)
+analysis,d3,5
+analytics,d8,5
+and,d5,8
+applications,d10,7
+artificial,d4,1
+artificial,d7,1
+cloud,d6,1
+cloud,d9,"1, 3"
+computing,d6,2
+computing,d8,8
+computing,d9,2
+data,d2,4
+data,d3,1
+data,d5,6
+data,d6,4
+data,d8,"1, 4"
+data,d9,6
+data,d10,9
+explores,d8,3
+improve,d10,4
+improves,d2,3
+intelligence,d4,2
+intelligence,d7,2
+learning,d1,2
+learning,d2,2
+learning,d5,"2, 10"
+learning,d7,5
+learning,d10,"2, 6"
+machine,d1,1
+machine,d2,1
+machine,d5,"1, 3, 9"
+machine,d7,4
+machine,d10,"1, 5"
+models,d5,4
+models,d7,6
+models,d10,3
+powers,d4,3
+processing,d2,5
+research,d8,7
+research,d10,8
+science,d3,2
+science,d5,7
+science,d8,2
+smart,d4,4
+storage,d6,5
+storage,d9,4
+support,d3,4
+support,d5,5
+supports,d6,3
+supports,d9,5
+systems,d4,5
+systems,d8,9
+systems,d9,7
+systems,d10,10
+through,d8,6
+tools,d3,3
+uses,d7,3
