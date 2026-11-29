@@ -1,8 +1,8 @@
 """
-spark_index.py  -  STEP 2 (Part A): the Apache Spark positional-index job
+ the Apache Spark positional-index job
 
 This is the ONLY file that needs pyspark. positional_index.py imports it lazily, so the rest
-of the project still works (with the pure-Python fallback) when Spark / Java is not installed.
+of the project still works (with the pure-Python fallback) when Spark is not installed.
 """
 import os
 import sys
